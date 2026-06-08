@@ -1,0 +1,8 @@
+.pageContainer {
+  background-color: #fcfcfc;
+  color: #1a1a1a;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

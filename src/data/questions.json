@@ -1,0 +1,72 @@
+[
+  {
+    "id": "lifestyle",
+    "title": "What best describes your lifestyle?",
+    "options": [
+      { "id": "student", "label": "Student", "points": 1 },
+      { "id": "professional", "label": "Professional", "points": 2 },
+      { "id": "business_owner", "label": "Business Owner", "points": 3 },
+      { "id": "creative", "label": "Creative Professional", "points": 2 },
+      { "id": "other", "label": "Other", "points": 1 }
+    ]
+  },
+  {
+    "id": "purpose",
+    "title": "Why are you buying this watch?",
+    "options": [
+      { "id": "first", "label": "First Watch", "points": 1 },
+      { "id": "daily", "label": "Daily Wear", "points": 2 },
+      { "id": "office", "label": "Office Wear", "points": 2 },
+      { "id": "special", "label": "Special Occasion", "points": 3 },
+      { "id": "collection", "label": "Collection", "points": 3 },
+      { "id": "gift", "label": "Gift", "points": 1 }
+    ]
+  },
+  {
+    "id": "budget",
+    "title": "What is your comfortable budget?",
+    "options": [
+      { "id": "under_10k", "label": "Under ₹10,000", "points": 1 },
+      { "id": "10k_12k", "label": "₹10,000 - ₹12,000", "points": 2 },
+      { "id": "12k_15k", "label": "₹12,000 - ₹15,000", "points": 3 },
+      { "id": "15k_plus", "label": "₹15,000+", "points": 4 }
+    ]
+  },
+  {
+    "id": "wristSize",
+    "title": "What is your wrist profile?",
+    "options": [
+      { "id": "small", "label": "Small (Under 6.5 inches)", "points": 1 },
+      { "id": "medium", "label": "Medium (6.5 - 7.25 inches)", "points": 2 },
+      { "id": "large", "label": "Large (Over 7.25 inches)", "points": 3 }
+    ]
+  },
+  {
+    "id": "maintenance",
+    "title": "How comfortable are you maintaining a mechanical watch?",
+    "subtitle": "They need to be wound, set, and serviced.",
+    "options": [
+      { "id": "minimal", "label": "Minimal (I just want it to work)", "points": 1 },
+      { "id": "moderate", "label": "Moderate (I don't mind winding it occasionally)", "points": 2 },
+      { "id": "enthusiast", "label": "Enthusiast (I love the ritual)", "points": 3 }
+    ]
+  },
+  {
+    "id": "knowledge_owned",
+    "title": "Have you owned a mechanical watch before?",
+    "options": [
+      { "id": "no", "label": "No, this is my first", "points": 1 },
+      { "id": "yes", "label": "Yes, but I want to learn more", "points": 2 },
+      { "id": "expert", "label": "Yes, I own several", "points": 3 }
+    ]
+  },
+  {
+    "id": "knowledge_power",
+    "title": "Do you know what 'power reserve' means?",
+    "options": [
+      { "id": "no", "label": "No idea", "points": 1 },
+      { "id": "vague", "label": "I've heard of it", "points": 2 },
+      { "id": "yes", "label": "Yes, it's how long it runs when not worn", "points": 3 }
+    ]
+  }
+]

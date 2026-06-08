@@ -1,0 +1,50 @@
+[
+  {
+    "id": "apollo-iii",
+    "name": "Apollo III",
+    "price": 11990,
+    "caseSize": 40,
+    "movement": "automatic",
+    "maintenanceLevel": "moderate",
+    "lifestyle": ["student", "professional"],
+    "style": ["daily", "office"],
+    "image": "/apollo_iii_watch.png",
+    "description": "A refined classic with an open-heart dial, perfect for both everyday wear and the office."
+  },
+  {
+    "id": "chronos-diver",
+    "name": "Chronos Deep Sea",
+    "price": 14500,
+    "caseSize": 42,
+    "movement": "automatic",
+    "maintenanceLevel": "enthusiast",
+    "lifestyle": ["creative professional", "business owner", "other"],
+    "style": ["daily", "casual"],
+    "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?q=80&w=600&auto=format&fit=crop",
+    "description": "A rugged dive watch that combines durability with striking presence."
+  },
+  {
+    "id": "minimalist-nomad",
+    "name": "Nomad Minimalist",
+    "price": 8999,
+    "caseSize": 38,
+    "movement": "hand-wound",
+    "maintenanceLevel": "minimal",
+    "lifestyle": ["student", "creative professional"],
+    "style": ["daily", "gift"],
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=600&auto=format&fit=crop",
+    "description": "Elegant and understated, this hand-wound piece is perfect for pure traditionalists."
+  },
+  {
+    "id": "heritage-classic",
+    "name": "Heritage Classic",
+    "price": 16000,
+    "caseSize": 39,
+    "movement": "automatic",
+    "maintenanceLevel": "moderate",
+    "lifestyle": ["business owner", "professional"],
+    "style": ["office", "special occasion", "collection"],
+    "image": "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=600&auto=format&fit=crop",
+    "description": "Timeless elegance built for the boardroom and beyond."
+  }
+]
